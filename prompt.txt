@@ -1,0 +1,16 @@
+Training 2026 Dashboard — Consolidated AI Prompt
+Student: Laya Waleed Alshami (202404582)
+
+Create a self-contained index.html that reproduces the Training 2026 dashboard shown in uiTask.mp4. Include HTML, inline CSS and vanilla JavaScript in one file. Use CSS Grid for the main page, semantic HTML elements, and at most two div elements. Keep the reference's red header, light-gray sidebar, side-by-side demonstration panels, white article, and white footer.
+
+The header must show a graduation-cap logo, Training 2026, Arabic/English switch, Add content and Clear content. Adding content from either the header or floating red plus button must append numbered, individually removable Update rows to the header. Clear removes them all and resets the numbering. Switching languages must translate interface controls, mirror the layout RTL/LTR, and leave the lesson in English.
+
+Include 15 sidebar entries: Dashboard, HTML Editor, CSS Styles, JS Console, Components, Templates, Snippets, Projects, Live Preview, Responsive Design, Color Palette, Typography, Animations, Debugger, and Settings. Give them compact colored icons and a subtle red hover state. Make the sidebar independently scrollable and horizontally resizable using a draggable divider; resizing must not cause overlap.
+
+Create two equal, adjacent panels. The first has a deep-red background, drifting translucent squares and centered white text reading CSS Animation. The second has a pale-gray background and an anatomical-heart visual. Prefer an embedded realistic visual that works offline. If an actual interactive 3D model is available, enable mouse drag rotation and wheel zoom; never describe a 2D animated image as a true interactive 3D model. Keep both panels within their boundaries on narrow screens.
+
+Under the panels, create an independently scrolling white article titled HTML, CSS & JavaScript with colored badges and explanations of the three technologies. Scrolling it must not move the panels or sidebar. Keep the red floating plus button above the footer, outside the article's scrolling region. Make the layout responsive, accessible to keyboard users, and respectful of reduced-motion preferences.
+
+Use a white footer with dark text listing HTML5, CSS3, JavaScript, the AI assistant actually used, and: Developed by Laya Waleed Alshami — Student ID: 202404582. Output the complete HTML source, with no separate code or asset files and no blocked external embeds.
+
+Documentation note: This is a consolidated revision of the development instructions, not the exact first prompt used during the project.
